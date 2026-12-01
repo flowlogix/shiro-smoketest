@@ -1,15 +1,15 @@
 name: "Dependabot Auto Approve and Merge"
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
     branches:
       - main
-      - jakarta-ee-10
+      - jakarta-ee-11
 
 jobs:
   call-automerge:
     uses: flowlogix/base-pom/.github/workflows/dependabot-automerge.yml@main
     with:
-      branches: 'main,jakarta-ee-10'
+      branches: 'main,jakarta-ee-11'
     secrets:
       github-token: ${{ secrets.GH_AUTOMERGE_TOKEN }}
