@@ -10,7 +10,7 @@
     <parent>
         <groupId>com.flowlogix</groupId>
         <artifactId>base-pom</artifactId>
-        <version>157</version>
+        <version>159</version>
     </parent>
 
     <properties>
